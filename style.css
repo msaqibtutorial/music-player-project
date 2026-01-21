@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.box {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    padding: 5vw;
+    display: flex;
+
+}
+
+.left {
+    width: 45%;
+    height: 80%;
+    background-color: green;
+    background-position: center;
+    background-size: cover;
+    /* padding: vw; */
+
+}
+
+.right {
+    width: 50%;
+    height: 100%;
+}
+
+.right h1 {
+    padding: 2vw;
+    font-weight: bold;
+}
+
+.allsongs {
+    width: 100%;
+    height: 100px;
+    border-bottom: 1px solid white;
+    padding: 1.5vh 1vw;
+    margin-left: 2vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cartbox img {
+    width: 50px;
+    height: 50px;
+}
+
+.cartbox h4 {
+    font-size: 1vw;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+.allsongs p {
+    font-size: 1vw;
+    font-family: serif;
+    font-weight: bold;
+}
+
+#player {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    color: white;
+    padding: 0;
+    position: absolute;
+    bottom: 10%;
+}
+
+
+#backward {
+
+    user-select: none;
+    cursor: pointer;
+    font-size: 3.5vw;
+}
+
+
+#play {
+    user-select: none;
+    cursor: pointer;
+    font-size: 3.5vw;
+
+}
+
+
+#forward {
+    user-select: none;
+    font-size: 3.5vw;
+    cursor: pointer;
+}
+
+
+
+@media (max-width : 800px) {
+    .box {
+
+        flex-direction: column;
+    }
+
+    .left {
+        width: 100%;
+        height: 100%;
+        background-position: center;
+        background-size: cover;
+
+    }
+
+    .right {
+        width: 100%;
+    }
+
+    .right h1 {
+        padding: 4vh 0vw;
+        font-weight: bold;
+        font-size: 4vw;
+    }
+
+    .cartbox h4 {
+        font-size: 2vw;
+        font-weight: bold;
+        font-family: sans-serif;
+    }
+
+    .allsongs p {
+        font-size: 2vw;
+        font-family: serif;
+        font-weight: bold;
+    }
+}
